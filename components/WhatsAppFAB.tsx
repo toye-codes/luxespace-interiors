@@ -1,7 +1,7 @@
 import { MessageCircle } from "lucide-react";
 
 export function WhatsAppFAB() {
-  const whatsappNumber = "+2348001234567"; // Replace with real number
+  const whatsappNumber = "+2348023567901"; // Replace with real number
   const message = encodeURIComponent("Hello LuxeSpace, I'd like to inquire about your design services.");
 
   return (

@@ -15,7 +15,7 @@ export default function AboutPage() {
       <section className="container mx-auto px-6 lg:px-12 py-12 md:py-24">
         <AnimatedSection>
           <div className="max-w-3xl mx-auto text-center">
-            <h1 className="text-5xl md:text-6xl font-serif text-brand-charcoal mb-6">Redefining Space & Form</h1>
+            <h1 className="text-5xl md:text-6xl font-serif text-gray-200 mb-6">Redefining Space & Form</h1>
             <p className="text-xl text-stone-500 leading-relaxed font-light">
               We are a premier interior architecture and design firm dedicated to creating sophisticated spaces that inspire and elevate everyday living.
             </p>
@@ -24,7 +24,7 @@ export default function AboutPage() {
       </section>
 
       {/* Story Image Section */}
-      <section className="container mx-auto px-6 lg:px-12 mb-24">
+      <section className="container mx-auto px-3 lg:px-12 mb-24">
         <AnimatedSection delay={200}>
           <div className="relative h-[60vh] w-full overflow-hidden">
             <Image

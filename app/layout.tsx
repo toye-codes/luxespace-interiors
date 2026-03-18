@@ -32,7 +32,7 @@ export default function RootLayout({
         className={`${inter.variable} ${cormorant.variable} antialiased min-h-screen flex flex-col`}
       >
         <Navbar />
-        <main className="flex-grow">{children}</main>
+        <main className="grow">{children}</main>
         <Footer />
         <WhatsAppFAB />
       </body>

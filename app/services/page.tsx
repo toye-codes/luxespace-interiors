@@ -14,30 +14,50 @@ export default function ServicesPage() {
       id: "residential",
       title: "Residential Interior Design",
       desc: "Transform your house into a bespoke home. We handle full-scale residential projects from spatial planning to final styling.",
-      benefits: ["Custom furniture curation", "Lighting & electrical plans", "Bespoke kitchen & bath design", "Turnkey execution"],
-      img: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop"
+      benefits: [
+        "Custom furniture curation",
+        "Lighting & electrical plans",
+        "Bespoke kitchen & bath design",
+        "Turnkey execution",
+      ],
+      img: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop",
     },
     {
       id: "commercial",
       title: "Commercial Interior Design",
       desc: "Create immersive brand experiences through physical spaces. We design offices, boutiques, and hospitality venues that inspire.",
-      benefits: ["Brand identity integration", "Ergonomic workspace optimization", "Retail flow planning", "Commercial-grade sourcing"],
-      img: "https://images.unsplash.com/photo-1600607687985-649089fbfe77?q=80&w=800&auto=format&fit=crop"
+      benefits: [
+        "Brand identity integration",
+        "Ergonomic workspace optimization",
+        "Retail flow planning",
+        "Commercial-grade sourcing",
+      ],
+      img: "https://images.unsplash.com/photo-1600210492493-0946911123ea?q=80&w=800&auto=format&fit=crop",
     },
     {
       id: "renovation",
       title: "Renovation & Remodeling",
       desc: "Breathe new life into outdated structures. Our renovation services cover everything from demolition to architectural finishes.",
-      benefits: ["Structural layout changes", "Plumbing & electrical updates", "Material specification", "Contractor management"],
-      img: "https://images.unsplash.com/photo-1600121848594-d8644e57abab?q=80&w=800&auto=format&fit=crop"
+      benefits: [
+        "Structural layout changes",
+        "Plumbing & electrical updates",
+        "Material specification",
+        "Contractor management",
+      ],
+      img: "https://images.unsplash.com/photo-1600121848594-d8644e57abab?q=80&w=800&auto=format&fit=crop",
     },
     {
       id: "consultation",
       title: "Design Consultation",
       desc: "Need expert direction without a full-service commitment? Our consultation sessions provide you with actionable design strategies.",
-      benefits: ["Color palette selection", "Layout recommendations", "Styling & accessorizing advice", "Material mood boards"],
-      img: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=800&auto=format&fit=crop"
-    }
+      benefits: [
+        "Color palette selection",
+        "Layout recommendations",
+        "Styling & accessorizing advice",
+        "Material mood boards",
+      ],
+      img: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=800&auto=format&fit=crop",
+    },
   ];
 
   return (
@@ -59,7 +79,7 @@ export default function ServicesPage() {
             <AnimatedSection key={service.id}>
               <div className={`flex flex-col md:flex-row gap-12 items-center ${index % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}>
                 
-                <div className="w-full md:w-1/2 relative h-[400px]">
+                <div className="w-full md:w-1/2 relative h-100">
                   <Image src={service.img} alt={service.title} fill className="object-cover shadow-xl" />
                 </div>
                 
